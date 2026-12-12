@@ -4,8 +4,7 @@ Welcome to my Homepage!
 
 
 ### Perosonal info and Research interest
-Currently I am the Chaired Associate Professor of Department of Applied Statistics in School of Statistics and Data Science at SUFE. My research interest includes theories and applications in statistical learning, functional data modeling and inference, and topics in high-dimensional statistics.
-
+Currently I am the Chaired Associate Professor of Department of Applied Statistics in School of Statistics and Data Science at SUFE. My research interest includes theories and applications in statistical learning theory and functional complex data modeling and inference.
 ### Education
 
 - Ph.D., Department of Statistical and Acturarial Sciences, UWO, ON, Canada
@@ -14,9 +13,8 @@ Currently I am the Chaired Associate Professor of Department of Applied Statisti
 
 
 ### Working Experience
-- 2025.1 to Present: Associate Professor in School of Statistics and Data Science, SUFE.
+- 2025.1 to Present: Chaired Associate Professor in School of Statistics and Data Science, SUFE.
                      Adjunct Professor, New York Univeristy (Shanghai Campus).
-- 2022.3 to 2028.2:  Chair Associate Professor in School of Statistics and Data Science, SUFE.
 - 2020.8 to 2024.12: Associate Professor in School of Statistics and Management, SUFE.
                      Adjunct Professor, New York Univeristy (Shanghai Campus).
                      Invited Adjunct Assistant Prosecutor, Shanghai Municipal Procuratorate.
@@ -26,34 +24,25 @@ Currently I am the Chaired Associate Professor of Department of Applied Statisti
 
 
 ### Research Grant
-- 2024.1 to 2026.12: Innovative Research Team of SUFE, participant
+- 2024.1 to 2026.12: Innovative Research Team of SUFE
 - 2023.1 to 2025.12: National Natural Science Foundation of China (grant no. 12201383)
 - 2022.1 to 2024.12: Shanghai Pujiang Program (grant no. 21PJC056)
-- 2021.1 to 2024.12: Innovative Research Team of SUFE, participant
-- 2021.1 to 2023.12: NLP Consulting Program with Ipsos Ltd., China
+- 2021.1 to 2024.12: Innovative Research Team of SUFE
 
 
 ### Teaching
 
 - Data Analysis and Statistical Modelling
-- Data Management and Visualization
+- Data Analysis and Visualization
 - Statistics
-- Mathematical Statistics
 - Predictive Analysis (for MBA)
 
 
-### Working Paper
-- **Liu, X**., Chen, S. & Hu, J.. Directed pathway tests on the asymmetric copula-based maximal tail dependence coefficient using directed acyclic graph models with an application to financial contagion. To be submitted.
-- Ma, H., Shen, Z., Feng, X. & **Liu, X.**. Sparsity learning via structured functional factor augmentation. Journal of the American Statistical Association. Under review.
-- **Liu, X.**, Qian, T. & Huang, M.. The penalized Mallows' random forest model and its asymptotic optimality. Canadian Journal of Statistics. Under review.
-- Li, W. & **Liu, X.**. Simultaneous variable selection and covariance estimation in high dimensional linear mixed model. Journal of Multivariate Analysis. Under review.
-- Zhang, Z. & **Liu, X.**. A unified framework of classification-based equality test of distributions. Canadian Journal of Statistics. Under review.
-- Guo, S., Wang, S. & **Liu, X.**. Ultra-high dimensional change point detection. Journal of Nonparametric Statistics. Major revision.
-
-
 ### Publication
+- Ma, H., Shen, Z., Feng, X. & **Liu, X.** (2026). Sparsity learning via structured functional factor augmentation. Statistica Sinica. Forthcoming.
+- Ma, H., Sang, P., Feng, X. & **Liu, X.** (2026). A robust mixed functional classifier with adaptive large margin loss. Journal of Multivariate Analysis. Forthcoming.
+- Gu, C., Huang, M., Li, Y. & **Liu, X.** (2026). Kernel regression with predictors in metric spaces. Electronic Journal of Statistics. 20 (2) 3707 - 3741, 2026. https://doi.org/10.1214/26-EJS2574
 - Zhang, Z., **Liu, X.**, Wang, S. & Teng, J. (2025). A minimax optimal two-stage algorithm for moment estimation under covariate shift. In Proceedingds of The Thirteenth International Conference on Learning Representations (ICLR). Forthcoming.
-- Ma, H., Sang, P., Feng, X. & **Liu, X.** (2025). A robust mixed functional classifier with adaptive large margin loss. Journal of Multivariate Analysis. Forthcoming.
 - Zhang, Z., Chen, S. & **Liu, X.**. (2025) A deep support vector clustering algorithm for unsupervised and semi-supervised learning. Canadia Journal of Statistics. Accepted.
 - Chen, S. Fang, Z., Li, Z. & **Liu, X.**. A novel block-coordinate gradient descent algorithm for simultaneous grouped selection of fixed and random effects in joint modeling. Statistics in Medicine. 43(23): 4595-4613. https://doi.org/10.1002/sim.10193.
 - Guo, S., **Liu, X**., Wang, S. & Zhang, Z.(2024). A novel Update and Propagation-based dynamic graph neural networks and its application to consumer finance data. Statistics and Its Interface, 17(3), 439-450. 
@@ -67,6 +56,14 @@ Currently I am the Chaired Associate Professor of Department of Applied Statisti
 - **Liu, X.**, Zhao, B., & He, W. (2020). Simultaneous feature selection and classification for data-adaptive kernel-penalized SVM. Mathematics, 8(10), 1846. https://doi.org/10.3390/math8101846.
 - **Liu, X.**, Wu, J., Yang, C. & Jiang, W. (2018). A maximal tail dependence-based clustering procedure for financial time series and its applications in portfolio selection. Risks, 6(115),1-18. 
 - Yang, C., **Liu, X.**, Wu, J., Li, Z & Jiang, W. (2018). Clustering of financial time series using jump tail dependence coefficient. Statistical Methods and Applications, 27(3), 491-513.
+
+### Working Papers
+- **Liu, X**., Chen, S. & Hu, J.. Directed pathway tests on the asymmetric copula-based maximal tail dependence coefficient using directed acyclic graph models with an application to financial contagion. Statistics and Its Interface. Accepted.
+- Chen, S., **Liu, X.**, Shen, X. & Wang, S.. Likelihood Ratio Tests for Poisson Graph with Directed Acyclicity Constraints. Journal of Machine Learning Research. Reject and Resubmit.
+- **Liu, X.**, Qian, T. & Huang, M.. The penalized Mallows' random forest model and its asymptotic optimality. Canadian Journal of Statistics. Under review.
+- Li, W. & **Liu, X.**. Simultaneous variable selection and covariance estimation in high dimensional linear mixed model. Journal of Multivariate Analysis. Under review.
+- Zhang, Z. & **Liu, X.**. A unified framework of classification-based equality test of distributions. Canadian Journal of Statistics. Under review.
+- Guo, S., Wang, S. & **Liu, X.**. Ultra-high dimensional change point detection. Journal of Nonparametric Statistics. Major revision.
 
 
  
