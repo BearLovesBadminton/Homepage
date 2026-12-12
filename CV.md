@@ -5,7 +5,7 @@
 Currently I am the Chaired Associate Professor of Department of Applied Statistics in School of Statistics and Data Science at SUFE. My research interest includes theories and applications in statistical learning theory and functional complex data modeling and inference.
 ### Education
 
-- Ph.D., Department of Statistical and Acturarial Sciences, UWO, ON, Canada
+- Ph.D., Department of Statistical and Acturarial Sciences, Western University, ON, Canada
 - M.Sc., School of Statistics and Management, SUFE
 - Bacholar, School of Statistics and Management, SUFE
 
